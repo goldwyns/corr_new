@@ -1,0 +1,13 @@
+Adoration of Trinity<br><br>
+<p class="p1">Holy, Holy, Holy, Lord God of hosts: heaven and earth are full of your glory; Glory be to you, O Lord most high.</p>
+<p class="m1">Blessed is he who has come, and is to come in the name of the Lord: Hosanna in the highest.</p>
+<p class="p1">Holy are you, O God</p>
+<p class="m1">Holy are you, O God</p>
+<p class="p1">Holy are you, O immortal</p>
+<p class="m1"> Holy are you, O immortal</p>
+<p class="p1">O Lord, our Redeemer, who was crucified for us, have mercy upon us.</p>
+<p class="m1"> O Lord, our Redeemer, who was crucified for us, have mercy upon us.</p>
+<p class="p1">O Lord, Holy Spirit, have mercy upon us.</p>
+<p class="m1"> O Lord, Holy Spirit, have mercy upon us.</p>
+<p class="p1">O Lord, accept our prayers and praises and have mercy upon us.</p>
+<p class="m1">O Lord, have compassion and mercy upon us.</p>

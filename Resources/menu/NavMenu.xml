@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+  <group android:checkableBehavior="single">
+    <item
+      android:id="@+id/nav_bible"
+      android:icon="@drawable/ic_games_black_24dp"
+      android:title="வேதம்" />
+    <item
+      android:id="@+id/nav_messages"
+      android:icon="@drawable/ic_music_video_black_24dp"
+      android:title="பாடல்" />
+    <item
+      android:id="@+id/nav_friends"
+      android:icon="@drawable/ic_widgets_black_24dp"
+      android:title="வழிபாடு முறைமை" />
+    <item 
+      android:id="@+id/nav_others1" 
+      android:icon="@drawable/ic_perm_data_setting_black_24dp" 
+      android:title="Settings" />
+    <item 
+      android:id="@+id/Contact" 
+      android:icon="@drawable/ic_perm_contact_calendar_black_24dp" 
+      android:title="தொடர்பு" />
+  </group>
+</menu>

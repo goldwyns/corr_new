@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/drawer_layout"
+    android:fitsSystemWindows="true">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/vsgo">
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.AppCompat.Light" />
+        <TableLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:stretchColumns="*"
+            android:id="@+id/vr1"
+            android:layout_below="@id/toolbar">
+            <TableRow>
+                <TextView
+                    android:background="@drawable/blue_button"
+                    style="@style/button_text"
+                    android:id="@+id/tx"
+					android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+                    android:textAlignment="center" />
+				 <TextView
+                    android:background="@drawable/blue_button"
+                    style="@style/button_text"
+                    android:id="@+id/textView1"
+                    android:layout_height="wrap_content"
+                    android:textStyle="bold"
+					android:layout_width="0dp"
+                    android:textAlignment="center" />
+				<TextView
+                    android:background="@drawable/blue_button"
+                    style="@style/button_text"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/textView3"
+					android:layout_width="0dp"
+                    android:textAlignment="center" />
+            </TableRow>
+            <TableRow>
+	                <Spinner
+					android:background="@drawable/gradient_spinner"
+					style="@style/button_text"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/spinner1"
+					android:layout_width="0dp"
+                    android:layout_weight="1" />               
+                <EditText
+                    style="@style/button_text"
+					android:background= "@drawable/red_button"	
+                    android:layout_height="wrap_content"
+					android:layout_width="0dp"
+                    android:id="@+id/editText1"
+                    android:inputType="number" />
+             <EditText
+					style="@style/button_text"
+					android:background= "@drawable/red_button"	
+                    android:layout_height="wrap_content"
+                    android:id="@+id/editText2"
+					android:layout_width="0dp"
+                    android:inputType="number" />
+			</TableRow>
+            <TableRow>
+                <Button
+                    android:background="@drawable/red_button"
+                    style="@style/button_text"
+                    android:text="செல்"
+                    android:layout_height="wrap_content"
+                    android:id="@+id/versego"
+                    android:layout_span="3" />
+            </TableRow>
+        </TableLayout>
+		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/mess1"
+            android:layout_below="@id/vr1">
+			<android.webkit.WebView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:id="@+id/webView1"
+             />
+		</LinearLayout>
+    </RelativeLayout>
+    <com.google.android.material.navigation.NavigationView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:id="@+id/nav_view"
+        app:menu="@menu/navmenu"
+        app:headerLayout="@layout/header" />
+</androidx.drawerlayout.widget.DrawerLayout>

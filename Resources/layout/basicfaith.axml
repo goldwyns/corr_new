@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/red_back"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:background="@drawable/blue_button"
+        style="@style/button_text"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="கிறிஸ்தவ அடிப்படை விசுவாசங்கள்" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+    <ListView
+        android:background="@drawable/red_button"
+        style="@style/button_text"
+        android:id="@+id/keerthanailist"
+        android:layout_height="match_parent"
+        android:layout_width="match_parent" />
+</LinearLayout>

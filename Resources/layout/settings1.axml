@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    File updated to use modern AndroidX and Material component namespaces.
+    This layout appears to be for a Settings screen, including a Spinner for text size.
+-->
+<androidx.drawerlayout.widget.DrawerLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/drawer_layout"
+    android:fitsSystemWindows="true">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/ite">
+
+        <!-- Toolbar migrated to androidx.appcompat.widget.Toolbar -->
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="?attr/actionBarSize"
+            android:background="?attr/colorPrimary"
+            android:theme="@style/ThemeOverlay.MaterialComponents.Dark.ActionBar"
+            app:popupTheme="@style/ThemeOverlay.MaterialComponents.Light" />
+
+		 <TextView
+            android:background="@drawable/blue_button"
+            style="@style/button_text1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/text1"			
+			android:text="Settings"
+            android:layout_below="@id/toolbar" />
+
+		<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+			android:layout_below="@id/text1"
+			android:id="@+id/tlay1"
+			android:layout_centerInParent="true"
+			android:layout_centerVertical="true"
+			android:layout_centerHorizontal="true"
+			android:gravity="center"
+			android:orientation="vertical"
+			android:background="@drawable/newimage"
+		>
+            <TableLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:stretchColumns="1"
+				android:gravity="center"
+                android:id="@+id/sr1">
+                <TableRow>
+                    <TextView
+                        android:background="@drawable/blue_button"
+                        style="@style/button_text"
+                        android:text="எழுத்து அளவு"
+                        android:layout_width="wrap_content"
+                        android:id="@+id/tx"
+                        android:layout_height="wrap_content"
+                        android:textStyle="bold"
+                        android:textAlignment="center" />
+                    <Spinner
+						android:background="@drawable/gradient_spinner"
+						style="@style/button_text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:id="@+id/webtextsizeid"
+                        android:layout_weight="1" />
+                </TableRow>
+				<TableRow>
+					<Button
+						android:background="@drawable/red_button"
+						style="@style/button_text"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+						android:layout_below="@+id/sr1"
+						android:id="@+id/setbutton"
+						android:text="Save"
+                        android:layout_weight="1" />
+                        <!-- Removed unnecessary xmlns definition from TextView and replaced fill_parent with match_parent for clarity -->
+                        <TextView
+                            android:minWidth="30dp"
+                            android:minHeight="30dp"
+                            android:id="@+id/textView1" />
+				</TableRow>
+            </TableLayout>
+		</LinearLayout>
+    </RelativeLayout>
+
+    <!-- NavigationView migrated to com.google.android.material.navigation.NavigationView -->
+    <com.google.android.material.navigation.NavigationView
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:id="@+id/nav_view"
+        app:menu="@menu/navmenu"
+        app:headerLayout="@layout/header" />
+</androidx.drawerlayout.widget.DrawerLayout>

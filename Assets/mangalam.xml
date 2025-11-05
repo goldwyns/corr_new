@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="../xsl/zefania2html-ltr.xsl"?>
+<XMLBIBLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" biblename="Tamil (JGS)" version="3.0.0.9.1" type="x-bible" status="v" revision="0">
+  <INFORMATION>
+    <title>Tamil (JGS)</title>
+    <creator />
+    <subject />
+    <description>Hail Jesus by the given talents</description>
+    <publisher />
+    <contributors />
+    <date>2017-04-20</date>
+    <type />
+    <format>JGS Markup Language</format>
+    <identifier>TAMJGS</identifier>
+    <source />
+    <language>TAM</language>
+    <coverage>எல்லாவற்றையும் சோதித்து பார்த்து நலமானதைப் பற்றிக்கொள்ளுங்கள்</coverage>
+    <rights>God</rights>
+  </INFORMATION>
+  <BIBLEBOOK>
+  <LETTER name="அ">
+  <VERS>
+<AID>001</AID>
+<SID>001</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>Easter Alleluya</RA1>
+<RA2>L.M with Alleluya</RA2>
+<TITLE>NA</TITLE>
+<DISP>எல்லா நண்மைக்கும் காரணா</DISP>
+  <SONG>எல்லா நண்மைக்கும் காரணா &lt;br&gt;எல்லாரும் போற்றும் ஆரணா&lt;br&gt;நல்ல நாதா வல்ல வேந்தா&lt;br&gt;பொல்லாப்பைப் போக்கும்&lt;br&gt;பேர் மன்னா&lt;br&gt;பல்கோடி நன்றி பூரணா&lt;br&gt;அல்லேலூயா அல்லேலூயா&lt;br&gt;அல்லேலூயா அல்லேலூயா&lt;br&gt;அல்லேலூயா&lt;br&gt;</SONG></VERS>
+  <VERS>
+  <AID>002</AID>
+<SID>002</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>SS242</RA1>
+<RA2>8,7,8,7,D</RA2>
+<TITLE>NA</TITLE>
+<DISP>கர்த்தர் தந்த ஈவுக்காக</DISP>
+  <SONG>கர்த்தர் தந்த ஈவுக்காக &lt;br&gt; என்றென்றைக்கும் தோத்திரம்!&lt;br&gt;விண்ணோர் மண்ணோர் கூட்டமாக&lt;br&gt; பாடுவார் சங்கீர்த்தனம்&lt;br&gt;மீட்கப்பட்ட யாவராலும்&lt;br&gt; ஏக தேவரீருக்கே &lt;br&gt;ஆரவாரமாய் என்றைக்கும்&lt;br&gt; தோத்திரம் உண்டாகவே &lt;br&gt;</SONG></VERS>
+  <VERS>
+  <AID>003</AID>
+<SID>003</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>St.John(Harvergal)</RA1>
+<RA2>6,6,6,6,8,8</RA2>
+<TITLE>NA</TITLE>
+<DISP>கெம்பீரமாகவே</DISP>
+  <SONG>கெம்பீரமாகவே &lt;br&gt;சங்கீதம் பாடுங்கள்&lt;br&gt;மாந்தர் எல்லாருமே&lt;br&gt;மகிழ்ந்து போற்றுங்கள்&lt;br&gt;பிதா குமாரன் ஆவியாம்&lt;br&gt;திரியேகருக்குத் துதியாம்&lt;br&gt;</SONG></VERS>
+  <VERS>
+    <AID>004</AID>
+<SID>004</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>Dismissal</RA1>
+<RA2>8,7,8,7,8,7</RA2>
+<TITLE>NA</TITLE>
+<DISP>கெம்பீரமாகவே</DISP>
+<SONG>பரமண்டலத்திலுள்ள &lt;br&gt;வானோர் நீங்கள் பக்தியாய்&lt;br&gt;இந்தப் பூமி எங்குமுள்&lt;br&gt;மண்ணோர் நீங்கள் களிப்பாய்&lt;br&gt;துதியுங்கள், துதியுங்கள்&lt;br&gt;பிதா சுதன் ஆவியை&lt;br&gt;</SONG></VERS>
+  <VERS>
+  <AID>005</AID>
+<SID>005</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>Margaret</RA1>
+<RA2>8,8,8,8,7</RA2>
+<TITLE>NA</TITLE>
+<DISP>மேன்மை கனம் துதி</DISP>
+  <SONG>மேன்மை கனம் துதி பலம் &lt;br&gt;கர்த்தருக்கு என்றும் ஏற்கும்&lt;br&gt;எங்கள் மீட்பர் இயேசு கிறிஸ்து&lt;br&gt;அல்லேலூயா அல்லேலூயா&lt;br&gt;கர்த்தருக்கு ஸ்தோத்திரம்&lt;br&gt;</SONG></VERS>
+  <VERS>
+  <AID>006</AID>
+<SID>006</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>NA</GROUP>
+<RA1>Bavarian 90</RA1>
+<RA2>NA</RA2>
+<TITLE>NA</TITLE>
+<DISP>யெகோவா யெகோவா </DISP>
+  <SONG>யெகோவா யெகோவா யெகோவா &lt;br&gt;உமக்கென்றும் துதி இஸ்தோத்திரம்&lt;br&gt;ஆமென் ஆமென்&lt;br&gt;நீர் சொல்ல முழு லோகமும்&lt;br&gt;தூளாய் போம் அம்மட்டுக்கும்&lt;br&gt;இங்கொலிக்கும் பாடல்&lt;br&gt;நீர் சுத்தர் சுத்தர் என்றாடல்&lt;br&gt;அல்லேலூயா அல்லேலூயா&lt;br&gt;</SONG></VERS>
+  <VERS>
+  <AID>007</AID>
+<SID>007</SID>
+<AUTHOR>NA</AUTHOR>
+<GROUP>மங்கள வாக்குத் திருநாள்</GROUP>
+<RA1>Annunciation</RA1>
+<RA2>S.M</RA2>
+<TITLE>Praise ye the Lord this day</TITLE>
+<DISP>ஆசித்த பக்தர்க்கு</DISP>
+  <SONG>ஆசித்த பக்தர்க்கு &lt;br&gt;சந்தோஷமானதாம்&lt;br&gt;இந்நாளுக்காய்க் கர்த்தாவுக்கு&lt;br&gt;கனம் புகழ் எல்லாம்&lt;br&gt;&lt;br&gt;2.ஸ்திரீயின் வித்தானவர்&lt;br&gt;ஓர் கன்னி கர்ப்பத்தில்&lt;br&gt;பிறப்பார்  என்று உத்தமர்&lt;br&gt;கண்டார் முன்னுரையில்&lt;br&gt;&lt;br&gt;3.விஸ்வாச பக்தியாய்&lt;br&gt;மா சாந்த மரியாள்&lt;br&gt;அருளின் வார்த்தை தாழ்மையாய்&lt;br&gt;பணிந்து நம்பினாள்&lt;br&gt;&lt;br&gt;4.தெய்வீக மாட்சிமை&lt;br&gt;உன்மேல் நிழலிடும்&lt;br&gt;என்னும் வாக்கேற்ற அம்மாதை&lt;br&gt;போல் நாமும் பணிவோம்&lt;br&gt;&lt;br&gt;5.மெய் அவதாரமும்&lt;br&gt;நம் மீட்பர் பிறப்பால்&lt;br&gt;தாயானாள் பாக்கியவதியாம்&lt;br&gt;காபிரியேல் வாக்கால்&lt;br&gt;6.சீர் கன்னி மைந்தனே&lt;br&gt;இயேசுவே தேவரீர்&lt;br&gt;பிதா நல்லாவியோடுமே&lt;br&gt;புகழ்ச்சி பெறுவீர்</SONG></VERS>
+  </LETTER>
+  </BIBLEBOOK>
+</XMLBIBLE>

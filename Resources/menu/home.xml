@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item
+      android:id="@+id/menu_home"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_home_black"
+      android:title="Home" />
+  <item
+      android:id="@+id/menu_prev"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_prev"
+      android:title="Prev" />
+  <item
+      android:id="@+id/menu_next"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_next"
+      android:title="Next" />
+</menu>

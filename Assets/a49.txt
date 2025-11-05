@@ -1,0 +1,32 @@
+<head>
+<style>
+.asd{
+color:#000000;
+margin:0px auto;
+padding:30px 15px;
+}
+body{
+background-color:lightblue;
+
+}
+</style>
+</head>
+<body>
+<center>
+<div class="asd">
+<b>அஞ்சல்</b><br>
+CSI உயிர்த்தெழுந்த மீட்பர் ஆலயம்<br>
+8/16, யுனைடெட் இந்தியா காலனி<br>
+2வது தெரு<br>
+கோடம்பாக்கம்<br>
+சென்னை-600 04<br>
+தமிழ்நாடு<br>
+இந்தியா<br>
+<br><br><b>
+அலுவலகம்:</b> <br>044 - 24726020 <br><br><b>
+Mail Id:</b><br> csirisenredeemer@gmail.com </b>
+</div>
+</center>
+</b>
+<br>
+</div>

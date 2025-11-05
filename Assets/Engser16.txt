@@ -1,0 +1,18 @@
+Responsive Portion<br><br>
+<p class="p1">O Lord, show us mercy upon us;</p>
+<p class="m1">And grant us your salvation.</p>
+<p class="p1">Endow your ministers with righteousness;</p>
+<p class="m1">And make your chosen people joyful.</p>
+<p class="p1">O Lord, save your people;</p>
+<p class="m1">And give your blessing to your Church.</p>
+<p class="p1">O Lord be gracious to our country;</p>
+<p class="m1">And mercifylly hear us when we call upon you.</p>
+<p class="p1">O Lord, guide our leaders;</p>
+<p class="m1">And give them wisdom from above.</p>
+<p class="p1">Give peace to the world, O Lord;</p>
+<p class="m1">And let your kingdom come on earth.</p>
+<p class="p1">O Lord, make us mindful of all in trouble and distress;</p>
+<p class="m1">And deliver those who are oppressed and marginalized.</p>
+<p class="p1">O God, send your Holy Spirit upon us;</p>
+<p class="m1">And make clean our hearts within us.</p>
+

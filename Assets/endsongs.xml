@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet type="text/xsl" href="../xsl/zefania2html-ltr.xsl"?>
+<XMLBIBLE xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" biblename="Tamil (JGS)" version="3.0.0.9.1" type="x-bible" status="v" revision="0">
+  <INFORMATION>
+    <title>Tamil (JGS)</title>
+    <creator />
+    <subject />
+    <description>Hail Jesus by the given talents</description>
+    <publisher />
+    <contributors />
+    <date>2017-04-20</date>
+    <type />
+    <format>JGS Markup Language</format>
+    <identifier>TAMJGS</identifier>
+    <source />
+    <language>TAM</language>
+    <coverage>எல்லாவற்றையும் சோதித்து பார்த்து நலமானதைப் பற்றிக்கொள்ளுங்கள்</coverage>
+    <rights>God</rights>
+  </INFORMATION>
+  <BIBLEBOOK>
+  <LETTER name="அ">
+  <VERS vnumber="001" cnumber="ஆ திரியேக ஸ்வாமியே">ஆ திரியேக ஸ்வாமியே &lt;br&gt;துணைசெய்தன்பாய்க் காரும்&lt;br&gt;பாவம் நீக்கும் கர்த்தரே&lt;br&gt;நன் மரணத்தைத் தாரும்&lt;br&gt;பேயின் சூதைத் தவிரும்&lt;br&gt;மெய் விசுவாசமாக&lt;br&gt;இருக்கிறதற்காக&lt;br&gt;வரம் அளிப்பீராக&lt;br&gt;உம்மை நம்பப் போதியும்&lt;br&gt;பிசாசு அம்பை எய்யும்&lt;br&gt;எச்சோதனையிலும்&lt;br&gt;நீர் அநுகூலம் செய்யும்&lt;br&gt;ஆமென் அது நிச்சயம்&lt;br&gt;தயாபரக் கிஸ்தோத்திரம்</VERS>
+  <VERS vnumber="002" cnumber="கர்த்தரே தற்காரும்">கர்த்தரே தற்காரும் &lt;br&gt;ஆசிர்வாதம் தாரும்&lt;br&gt;எங்கள்மேல் உம் முகத்தை&lt;br&gt;வைத்து வீசும் ஒளியை&lt;br&gt;&lt;br&gt;எங்களுக்கென்று&lt;br&gt;சமாதானம் தந்து&lt;br&gt;கிறிஸ்தைக் காட்டிப் போதிக்கும்&lt;br&gt;உமதாவியைக் கொடும்&lt;br&gt;&lt;br&gt;எங்கள் மீட்பரான&lt;br&gt;இயேசுவின் மேலான&lt;br&gt;நாமத்துக்கு மகிமை&lt;br&gt;ஆமென் கேட்பீர் ஜெபத்தை&lt;br&gt;&lt;br&gt;</VERS>
+  <VERS vnumber="003" cnumber="கர்த்தாவே  பயங்கள்">கர்த்தாவே  &lt;br&gt;பயங்கள் நீக்கிடும்&lt;br&gt;விழிக்குமட்டும் தூதரின்&lt;br&gt;நற்காவல் ஈந்திடும்&lt;br&gt;</VERS>
+  <VERS vnumber="004" cnumber="தெய்வ ஆசிர்வாதத்தோட">தெய்வ ஆசிர்வாதத்தோட &lt;br&gt;அடியாரை அனுப்பும்&lt;br&gt;வார்த்தை என்னும் அப்பத்தாலே&lt;br&gt;போஷித்து வளர்ப்பியும்&lt;br&gt;இப்போதும்மைத் தேடிவந்து&lt;br&gt;மனதாரப் போற்றினோம்&lt;br&gt;மோட்ச லோகத்தில் களித்து&lt;br&gt;உம்மை வாழ்த்தித் தொழுவோம்&lt;br&gt;</VERS>
+  </LETTER>
+  </BIBLEBOOK>
+</XMLBIBLE>

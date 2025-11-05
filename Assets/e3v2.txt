@@ -1,0 +1,11 @@
+<p class="p1">The Lord is his holy temple, let all the earth keep silence before him. </p>
+<p class="m1">Honour and majest are before him; strength and beauty are in his sanctuary. </p>
+<p class="p1">I, through the abundance of your steadfast love, will enter your house. </p>
+<p class="m1">I will bow down toward your holy temple in awe of you. </p>
+<p class="p1">The Lord is my light and my salvation, whom shall i fear? </p>
+<p class="m1">The Lord is the stronghold of my life; of whom shall i be afraid? </p>
+<p class="p1">He does not deal with us according to our sins, nor repay us according to our iniquities. </p>
+<p class="m1">For as the heavens are high above the earth, so great is his steadfast love toward those who fear him. </p>
+<p class="p1">What shall I returen to the Lord for all his bounty to me? </p>
+<p class="m1">I will lift up the cup of salvation and call on the name of the Lord. </p>
+<p class="all">Let the words of my mouth and the meditation of my heart be acceptable to you, O Lord, my rock and my redeemer.</p>

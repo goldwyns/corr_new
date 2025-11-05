@@ -1,0 +1,7 @@
+The Prayers<br><br>
+<p class="p1">The Lord be with you</p>
+<p class="m1">And with your spirit.</p>
+Let us pray:<br>
+<p class="p1">Lord, have mercy upon us.</p>
+<p class="m1">Christ, have mercy upon us.</p>
+<p class="p1">Lord, have mercy upon us.</p>

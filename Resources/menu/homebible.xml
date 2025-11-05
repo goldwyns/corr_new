@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+      xmlns:app="http://schemas.android.com/apk/res-auto">
+  <item
+      android:id="@+id/menu_en"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_en"
+      android:title="EN" />
+  <item
+      android:id="@+id/menu_ta"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_tn"
+      android:title="TA" />
+  <item
+      android:id="@+id/menub_prev"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_prev"
+      android:title="Prev" />
+  <item
+      android:id="@+id/menub_next"
+      app:showAsAction="always"
+      android:icon="@drawable/ic_action_content_next"
+      android:title="Next" />
+</menu>
